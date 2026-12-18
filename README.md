@@ -64,10 +64,6 @@ Install the dependencies specified in the selected project's `requirements.txt` 
 - Explore modern developments in Generative AI and large language models.
 - Improve skills in model development, evaluation, and deployment.
 
-## Contributions
-
-Suggestions, bug reports, and improvements are welcome. If you find something that can be improved, feel free to open an issue or submit a pull request.
-
 ## About This Repository
 
 This repository brings together my work and experiments across different areas of AI and machine learning. It will continue to grow as I explore new techniques, build projects, and work on practical applications.
